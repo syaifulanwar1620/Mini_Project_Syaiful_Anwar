@@ -1,1 +1,3 @@
-# Modul-machine-learning-pertemuan-1-13-Syaiful-Anwar-20234350025644
+# Mini Project Machine Learning
+# Syaiful Anwar
+# 202343500256
