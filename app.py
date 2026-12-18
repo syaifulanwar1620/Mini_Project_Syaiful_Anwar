@@ -5,7 +5,6 @@ import joblib
 # ===================== KONFIGURASI HALAMAN =====================
 st.set_page_config(
     page_title="Prediksi Customer Churn - Telco",
-    page_icon="📉",
     layout="centered"
 )
 
@@ -17,7 +16,7 @@ def load_model():
 model = load_model()
 
 # ===================== HEADER =====================
-st.title("📉 Prediksi Customer Churn - Telco")
+st.title("Prediksi Customer Churn - Telco")
 st.markdown(
     "Aplikasi ini memprediksi apakah seorang pelanggan berisiko **churn** "
     "(berhenti berlangganan) berdasarkan profil dan riwayat layanannya. "
