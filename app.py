@@ -60,7 +60,7 @@ senior_citizen = 1 if senior_citizen_label == "Yes" else 0
 st.divider()
 
 # ===================== PREDIKSI =====================
-if st.button("🔍 Prediksi Churn", use_container_width=True):
+if st.button(" Prediksi Churn", use_container_width=True):
 
     # Susun input persis sesuai kolom & urutan fitur yang diharapkan pipeline
     input_df = pd.DataFrame([{
